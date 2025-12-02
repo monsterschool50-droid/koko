@@ -1,0 +1,37 @@
+.pro-grills-section {
+  display: flex;
+  margin-top: 30px;
+  background-color: #333;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.pro-grills-text {
+  flex-basis: 50%;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.pro-grills-text h2 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+.pro-grills-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.pro-grills-image {
+  flex-basis: 50%;
+
+  background-image: url("../assets/young-men-roasting-barbecue-on-grill-in-cottage-countryside%204.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-size: cover;
+  background-position: center;
+}

@@ -1,0 +1,205 @@
+
+
+.checkout-page {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.checkout-empty {
+  text-align: center;
+  padding: 50px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  color: #e60028;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.checkout-layout {
+  display: flex;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+
+.checkout-form {
+  flex: 2;
+}
+
+.form-section {
+  margin-bottom: 30px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 20px;
+}
+.form-section:last-child { border-bottom: none; }
+
+.form-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.form-group { margin-bottom: 15px; }
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+.form-row .form-group { flex: 1; }
+
+
+.payment-options {
+  display: flex;
+  gap: 15px;
+}
+.payment-option {
+  flex: 1;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+.payment-option.active {
+  border-color: #e60028;
+  background-color: #fff5f5;
+}
+
+
+.checkout-summary {
+  flex: 1;
+  background-color: #f9f9f9;
+  padding: 25px;
+  border-radius: 8px;
+  height: fit-content;
+}
+.checkout-items-preview {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+}
+.checkout-item-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.summary-divider {
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+.summary-row.total {
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.place-order-btn {
+  width: 100%;
+  background-color: #e60028;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.place-order-btn:hover { background-color: #c00; }
+
+.policy-text {
+  font-size: 12px;
+  color: #999;
+  margin-top: 15px;
+  text-align: center;
+}
+
+
+
+.success-modal-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.success-icon-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.success-check-icon {
+  font-size: 40px;
+  color: #38a169;
+  background-color: #f0fff4;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #38a169;
+  animation: popIn 0.5s ease;
+}
+
+.success-modal-content h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.success-message {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.success-contact {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.success-close-btn {
+  background-color: #e60028;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.success-close-btn:hover {
+  background-color: #c00;
+}
+
+/* Иконканын анимациясы */
+@keyframes popIn {
+  0% { transform: scale(0); opacity: 0; }
+  80% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); }
+}

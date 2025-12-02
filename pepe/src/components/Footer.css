@@ -1,0 +1,118 @@
+.site-footer {
+  background-color: #222;
+  color: #fff;
+  padding-top: 50px;
+  margin-top: 50px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+
+.footer-column h3 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #fff;
+  border-bottom: 2px solid #e60028;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.footer-desc {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s;
+}
+
+.footer-column ul li a:hover {
+  color: #e60028;
+}
+
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.footer-contact-item a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-contact-item a:hover {
+  color: #fff;
+}
+
+.work-hours {
+  font-size: 13px;
+  color: #777;
+  margin-top: 10px;
+}
+
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.social-icon {
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.social-icon:hover {
+  background-color: #e60028;
+}
+
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #777;
+}

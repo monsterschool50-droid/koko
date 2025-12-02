@@ -1,0 +1,46 @@
+
+
+.hero-banner {
+  background-image: url('../assets/Screenshot 2025-11-20 135907.png');
+  background-size: cover;
+  background-position: center;
+  padding: 50px;
+  border-radius: 8px;
+  color: white;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+}
+.hero-content h1 {
+  font-size: 36px;
+  margin-top: 0;
+}
+.hero-content ul {
+  list-style: none;
+  padding-left: 0;
+}
+.hero-content li {
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+.hero-button {
+  background-color: #e60028;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+
+.hero-banner {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hero-banner:hover {
+  transform: scale(1.01);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}

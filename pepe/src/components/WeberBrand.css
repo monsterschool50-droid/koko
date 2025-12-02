@@ -1,0 +1,60 @@
+
+
+.weber-brand-section {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 25px;
+  margin-top: 30px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.weber-brand-section .section-header {
+  margin-bottom: 20px;
+}
+
+.weber-brand-section h2 {
+  font-size: 28px;
+  margin: 0;
+  text-align: center;
+}
+
+.weber-brand-content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.weber-image-slider {
+  flex-basis: 50%;
+}
+
+.weber-image-slider img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.weber-text-content {
+  flex-basis: 50%;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.slider-dots {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ccc;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: #e60028;
+}

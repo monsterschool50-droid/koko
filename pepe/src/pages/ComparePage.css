@@ -1,0 +1,93 @@
+
+
+.compare-page, .compare-page-empty {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  min-height: 400px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 50px;
+}
+.go-home-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #e60028;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+
+.compare-table-wrapper {
+  overflow-x: auto; 
+  margin-top: 20px;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.compare-table td {
+  padding: 15px;
+  border: 1px solid #eee;
+  vertical-align: top;
+  text-align: center;
+}
+
+.compare-table .first-col {
+  text-align: left;
+  font-weight: bold;
+  background-color: #f9f9f9;
+  width: 200px;
+}
+
+.product-col {
+  position: relative;
+}
+.product-col img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.compare-remove {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #ccc;
+}
+.compare-remove:hover { color: #e60028; }
+
+.compare-title {
+  display: block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 14px;
+}
+.compare-title:hover { color: #e60028; }
+
+.compare-price {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.compare-buy-btn {
+  background-color: #e60028;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}

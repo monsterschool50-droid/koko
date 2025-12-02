@@ -1,0 +1,86 @@
+
+
+.sidebar {
+  width: 280px;
+  padding-right: 20px;
+  border-right: 1px solid #eee;
+  flex-shrink: 0;
+}
+
+.filter-block {
+  margin-bottom: 25px;
+}
+
+.filter-block h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+.filter-block h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.category-list li {
+  margin-bottom: 10px;
+}
+.category-list a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.category-list a:hover {
+  color: #e60028;
+}
+.category-list a span {
+  color: #999;
+}
+
+
+.price-filter label {
+  font-size: 16px;
+  font-weight: 500;
+}
+.price-inputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+.price-inputs input {
+  width: 100px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  text-align: center;
+}
+
+
+.checkbox-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.checkbox-list li {
+  margin-bottom: 8px;
+}
+.checkbox-list label {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  cursor: pointer;
+}
+.checkbox-list input {
+  margin-right: 10px;
+}
+.checkbox-list span {
+  color: #999;
+  margin-left: auto;
+}
